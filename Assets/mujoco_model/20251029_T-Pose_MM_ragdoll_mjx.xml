@@ -1,0 +1,281 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mujoco model="20251029_T-Pose_MM_ragdoll">
+  <!--Modified by unity_mjcf_to_mjx.py on 2025-12-11-->
+  <worldbody>
+    <geom density="1000" type="plane" size="100 100 0.01" pos="0.07141012 -0.1193903 -0.009" quat="-1 0 0 0" name="floor" material="groundplane" contype="1" conaffinity="1"/>
+    <body pos="0.0 0.0 0.9181875" quat="0.7000312209129333 0.7141122817993164 0.0 0.0" name="root">
+      <geom density="800" type="capsule" size="0.09269714 0.037" pos="0 -0.002999992 0.005999938" quat="-0.5 -0.5 -0.5 -0.5" name="root_geom"/>
+      <freejoint name="freejoint"/>
+      <body pos="0 0 0" quat="0 0 0.7493602 0.6621625" name="lhipjoint">
+        <geom density="800" type="capsule" size="0.007999999 0.01401844" pos="0.03266491 -0.02941889 0.01584461" quat="0.5707999 -0.566602 -0.5942638 -3.010123E-08" name="lhipjoint"/>
+        <body pos="0.09345642 -6.156905E-09 -5.92858E-08" quat="-0.7019666 -0.7121242 -5.332803E-08 -0.01103589" name="lfemur">
+          <joint name="lfemurr_x" type="hinge" axis="1 0 0" range="-137.51 137.51" actuatorfrcrange="-360 360" stiffness="100" damping="10"/>
+          <joint name="lfemurr_y" type="hinge" axis="0 1 0" range="-137.51 137.51" actuatorfrcrange="-360 360" stiffness="100" damping="10"/>
+          <joint name="lfemurr_z" type="hinge" axis="0 0 1" range="-137.51 137.51" actuatorfrcrange="-360 360" stiffness="100" damping="10"/>
+          <geom density="800" type="capsule" size="0.07000001 0.2005696" pos="-0.001000001 -0.217 0.03799997" quat="0.6713552 -0.7206395 -0.1262775 -0.118384" name="lfemur"/>
+          <body pos="-0.007557416 -0.4435144 0.04351531" quat="-0.9993187 0.03531113 4.187506E-09 0.01074156" name="ltibia">
+            <joint type="hinge" name="ltibiarx" axis="0.9998702 0.004902584 0.0153437" range="0.5729578 170" actuatorfrcrange="-360 360" stiffness="100" damping="10"/>
+            <geom density="800" type="capsule" size="0.04000001 0.15" pos="0.005 -0.2000001 -0.005000026" quat="0.6963642 -0.6963644 -0.1227881 -0.122788" name="ltibia"/>
+            <body pos="0.002328704 -0.4203677 -0.01743226" quat="0.7277718 -0.684842 0.02188299 0.0293443" name="lfoot">
+              <joint type="hinge" name="lfootrz" axis="0.0876422 0.9961408 -0.004709332" range="-69.99997 20.00001" actuatorfrcrange="-180 180" stiffness="60" damping="6"/>
+              <joint type="hinge" name="lfootrx" axis="0.9961478 -0.08765496 -0.002510026" range="-44.99999 45.83662" actuatorfrcrange="-180 180" stiffness="60" damping="6"/>
+              <geom density="800" type="capsule" size="0.02500001 0.07433106" pos="-0.02910001 -0.0683 -0.01729999" quat="0.6794589 -0.7329362 0.02831344 -0.01840649" name="lfoot" class="contact"/>
+              <geom density="800" type="capsule" size="0.02500001 0.07433106" pos="0.0249 -0.06830002 -0.01730004" quat="0.6503085 -0.6842738 -0.2613866 -0.2013592" name="lfoot_ch" class="contact"/>
+              <body pos="-0.01280872 -0.1450186 -0.01905064" quat="-1 -5.428095E-10 -1.195289E-08 -1.426201E-08" name="ltoes">
+                <joint type="hinge" name="ltoesrx" axis="1 5.343491E-08 2.319958E-08" range="-90.00021 20.00001" actuatorfrcrange="-144 144"/>
+                <geom density="800" type="sphere" size="0.025" pos="0.007799999 -0.0374001 0.005599966" quat="-1 4.757755E-10 1.159979E-08 -2.671745E-08" name="ltoes0"/>
+                <geom density="800" type="sphere" size="0.025" pos="0.0378 -0.03740012 0.005600032" quat="-1 4.757755E-10 1.159979E-08 -2.671745E-08" name="ltoes1"/>
+                <geom density="800" type="sphere" size="0.025" pos="-0.02220001 -0.03740012 0.005600025" quat="-1 4.757755E-10 1.159979E-08 -2.671745E-08" name="ltoes2"/>
+                <site type="sphere" size="0.01" pos="0.01323598 -2.254933E-05 0.008753475" quat="-1 4.757755E-10 1.159979E-08 -2.671745E-08" name="site_60"/>
+              </body>
+              <site name="lfoot" quat="-0.0437 -0.0036 -0.0540 -0.9976"/>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body pos="0 0 0" quat="0 0 0.7493602 0.6621625" name="rhipjoint">
+        <geom density="800" type="capsule" size="0.008000002 0.01401845" pos="-0.03266491 -0.02941889 0.01584461" quat="0.5748562 -0.5475942 0.6080139 -3.211351E-08" name="rhipjoint"/>
+        <body pos="-0.09345641 0 0" quat="-0.7013 -0.7127647 5.610324E-08 0.01202305" name="rfemur">
+          <joint name="rfemurr_x" type="hinge" axis="1 0 0" range="-137.51 137.51" actuatorfrcrange="-360 360" stiffness="100" damping="10"/>
+          <joint name="rfemurr_y" type="hinge" axis="0 1 0" range="-137.51 137.51" actuatorfrcrange="-360 360" stiffness="100" damping="10"/>
+          <joint name="rfemurr_z" type="hinge" axis="0 0 1" range="-137.51 137.51" actuatorfrcrange="-360 360" stiffness="100" damping="10"/>
+          <geom density="800" type="capsule" size="0.06999999 0.2005696" pos="-2.877393E-10 -0.2199999 0.03699997" quat="0.6713564 -0.7206501 0.1262086 0.1183854" name="rfemur"/>
+          <body pos="0.008239724 -0.4434222 0.04432407" quat="-0.9990239 0.0421426 -9.042313E-09 -0.01323517" name="rtibia">
+            <joint type="hinge" name="rtibiarx" axis="0.9998257 -0.008196047 -0.01677364" range="0.5729578 170" actuatorfrcrange="-360 360" stiffness="100" damping="10"/>
+            <geom density="800" type="capsule" size="0.04 0.15" pos="-0.009999994 -0.2029999 -0.006999854" quat="0.6963639 -0.6963644 0.1227881 0.122788" name="rtibia"/>
+            <body pos="-0.003819889 -0.4201207 -0.02241187" quat="0.7261875 -0.6862424 0.02481676 0.0332784" name="rfoot">
+              <joint type="hinge" name="rfootrz" axis="0.0663716 0.9977275 0.0116046" range="-20.00001 69.99997" actuatorfrcrange="-180 180" stiffness="60" damping="6"/>
+              <joint type="hinge" name="rfootrx" axis="0.9976334 -0.06614704 -0.01876609" range="-44.99999 45.83662" actuatorfrcrange="-180 180" stiffness="60" damping="6"/>
+              <geom density="800" type="capsule" size="0.02500002 0.07433111" pos="-0.03760002 -0.06740014 -0.02099998" quat="0.6478955 -0.6774051 0.2753727 0.2133639" name="rfoot" class="contact"/>
+              <geom density="800" type="capsule" size="0.02500001 0.07433111" pos="0.01640001 -0.06740006 -0.02099997" quat="0.6821194 -0.7301586 -0.01660764 0.03614053" name="rfoot_ch" class="contact"/>
+              <body pos="-0.01001088 -0.1449082 -0.02141968" quat="-1 -5.168769E-10 -9.387091E-09 -2.193319E-08" name="rtoes">
+                <joint type="hinge" name="rtoesrx" axis="1 -1.5641E-08 -1.605721E-08" range="-90.00021 20.00001" actuatorfrcrange="-144 144"/>
+                <geom density="800" type="sphere" size="0.02500001" pos="-0.003299993 -0.03880002 0.002100121" quat="-1 -1.923819E-10 -8.028604E-09 7.820497E-09" name="rtoes0"/>
+                <geom density="800" type="sphere" size="0.02500001" pos="0.02670002 -0.03879999 0.002100247" quat="-1 -1.923819E-10 -8.028604E-09 7.820497E-09" name="rtoes1"/>
+                <geom density="800" type="sphere" size="0.02500001" pos="-0.03330002 -0.03880004 0.002100114" quat="-1 -1.923819E-10 -8.028604E-09 7.820497E-09" name="rtoes2"/>
+                <site type="sphere" size="0.01" pos="0.0007226254 -0.001269039 0.006297661" quat="-1 -1.923819E-10 -8.028604E-09 7.820497E-09" name="site_65"/>
+              </body>
+              <site name="rfoot" quat="-0.0326 -0.0109 -0.0456 -0.9984"/>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body pos="9.429641E-09 0.112778 -0.004495253" quat="-0.003657484 0.007909399 0.9987629 0.04895646" name="lowerback">
+        <joint name="lowerbackr_x" type="hinge" axis="1 0 0" range="-37.24227 37.24227" actuatorfrcrange="-540 540" stiffness="600" damping="60"/>
+        <joint name="lowerbackr_y" type="hinge" axis="0 1 0" range="-37.24227 37.24227" actuatorfrcrange="-540 540" stiffness="600" damping="60"/>
+        <joint name="lowerbackr_z" type="hinge" axis="0 0 1" range="-37.24227 37.24227" actuatorfrcrange="-540 540" stiffness="600" damping="60"/>
+        <geom density="800" type="capsule" size="0.09269716 0.03770305" pos="0.001165146 0.0738667 -0.01005084" quat="0.7071071 1.920904E-07 0.7071065 -8.077795E-08" name="lowerback"/>
+        <body pos="0.002393131 0.1414789 -0.01636096" quat="-0.9997399 0.02216384 -0.0001444812 0.005388673" name="upperback">
+          <joint type="hinge" name="upperbackrz" axis="0.003911078 0.9686946 0.2482246" range="-30.00002 30.00002" actuatorfrcrange="-540 540" stiffness="600" damping="60"/>
+          <joint type="hinge" name="upperbackry" axis="0.007542103 0.2481903 -0.9686819" range="-30.00002 30.00002" actuatorfrcrange="-540 540" stiffness="600" damping="60"/>
+          <geom density="800" type="capsule" size="0.0993153 0.03611098" pos="-0.002000001 0.07600001 0.03300002" quat="0.7071067 1.368791E-07 0.7071071 -7.60884E-08" name="upperback"/>
+          <body pos="0.0008378504 0.1479681 2.820707E-05" quat="-1 9.801049E-13 1.774336E-10 -1.50753E-10" name="thorax">
+            <joint name="thoraxr_x" type="hinge" axis="1 0 0" range="-37.24227 37.24227" actuatorfrcrange="-240 240" stiffness="100" damping="40"/>
+            <joint name="thoraxr_y" type="hinge" axis="0 1 0" range="-37.24227 37.24227" actuatorfrcrange="-240 240" stiffness="100" damping="40"/>
+            <joint name="thoraxr_z" type="hinge" axis="0 0 1" range="-37.24227 37.24227" actuatorfrcrange="-240 240" stiffness="100" damping="40"/>
+            <geom density="800" type="capsule" size="0.08000002 0.04335027" pos="-0.0009999991 0.08500003 0.03699999" quat="0.7071066 1.298879E-07 0.7071071 -1.467377E-08" name="thorax"/>
+            <body pos="0.0007395624 0.1897004 0.05283768" quat="-0.9739447 -0.1868149 -0.00300325 -0.1285427" name="upperneck">
+              <joint name="upperneckr_x" type="hinge" axis="1 0 0" range="-30.0803 30.0803" actuatorfrcrange="-360 360" stiffness="300" damping="30"/>
+              <joint name="upperneckr_y" type="hinge" axis="0 1 0" range="-30.0803 30.0803" actuatorfrcrange="-360 360" stiffness="300" damping="30"/>
+              <joint name="upperneckr_z" type="hinge" axis="0 0 1" range="-30.0803 30.0803" actuatorfrcrange="-360 360" stiffness="300" damping="30"/>
+              <geom density="800" type="capsule" size="0.04000002 0.009272542" pos="0.008499955 0.05899986 -0.02200002" quat="-0.6455708 -0.7483385 0.132607 0.07512563" name="upperneck"/>
+              <body pos="0.02504725 0.09489013 -0.004439115" quat="-1 -3.689808E-08 2.452113E-08 7.629868E-08" name="head">
+                <joint name="headr_x" type="hinge" axis="1 0 0" range="-0.525 0.525" actuatorfrcrange="-72 72" stiffness="100" damping="20"/>
+                <joint name="headr_y" type="hinge" axis="0 1 0" range="-0.525 0.525" actuatorfrcrange="-72 72" stiffness="100" damping="20"/>
+                <joint name="headr_z" type="hinge" axis="0 0 1" range="-0.525 0.525" actuatorfrcrange="-72 72" stiffness="100" damping="20"/>
+                <geom density="800" type="capsule" size="0.08000003 0.024104" pos="0.03410004 0.0950001 -0.001800016" quat="-0.626251 0.7689576 -0.03947398 0.1222959" name="head"/>
+                <site type="sphere" size="0.01000001" pos="-0.005777339 0.1633077 -0.004244691" quat="-1 1.184592E-07 3.087707E-08 2.436573E-07" name="site_68"/>
+                <site name="head" quat="-0.1039 -0.0796 -0.7730 -0.6207"/>
+              </body>
+            </body>
+            <body pos="0.0006231575 0.1425357 0.0290535" quat="-0.9865804 0.007147787 -0.03330543 0.1596842" name="lclavicle">
+              <joint type="hinge" name="lclaviclerz" axis="-0.3177233 0.9142835 0.251272" range="-20 20.00001" actuatorfrcrange="-240 240" stiffness="100" damping="40"/>
+              <joint type="hinge" name="lclaviclery" axis="-0.009731915 0.261845 -0.9650608" range="-20.00001 10" actuatorfrcrange="-240 240" stiffness="100" damping="40"/>
+              <geom density="800" type="capsule" size="0.07500005 0.05477295" pos="0.08800006 0.01599992 -0.00200002" quat="0.6879712 0.2789879 -0.6699716 1.796943E-07" name="lclavicle"/>
+              <body pos="0.1744323 0.05685996 0.01366931" quat="0.1540857 0.7825326 -0.5664753 0.2073802" name="lhumerus">
+                <joint name="lhumerusr_x" type="hinge" axis="1 0 0" range="-120.0 120.0" actuatorfrcrange="-96 96" stiffness="20" damping="12"/>
+                <joint name="lhumerusr_y" type="hinge" axis="0 1 0" range="-120.0 120.0" actuatorfrcrange="-96 96" stiffness="20" damping="12"/>
+                <joint name="lhumerusr_z" type="hinge" axis="0 0 1" range="-120.0 120.0" actuatorfrcrange="-96 96" stiffness="20" damping="12"/>
+                <geom density="800" type="capsule" size="0.04200003 0.1372527" pos="-0.0009999357 -0.1480001 -0.007999995" quat="0.623975 -0.5997425 0.3204726 0.3850483" name="lhumerus"/>
+                <body pos="0.01247787 -0.3040177 -0.0211419" quat="-1 -1.567643E-07 1.412737E-07 1.717219E-07" name="lradius">
+                  <joint type="hinge" name="lradiusrx" axis="0.8660253 8.584102E-07 0.5000002" range="-10 170" actuatorfrcrange="-144 144" damping="5"/>
+                  <geom density="800" type="capsule" size="0.03000002 0.08000006" pos="0.001999993 -0.129 -0.002000032" quat="0.6240495 -0.5996511 0.3202433 0.3852605" name="lradius"/>
+                  <body pos="0.01068464 -0.2603217 -0.0181032" quat="-0.497882 -0.03896613 0.8647641 0.05271475" name="lhand">
+                    <geom density="800" type="ellipsoid" size="0.03500003 0.02000001 0.04500004" pos="0.01150003 -0.03140004 -0.005600084" quat="1.011403E-06 -1.453708E-06 -0.7071085 -0.7071056" name="lhand" class="contact"/>
+                    <body pos="0.01150003 -0.08960017 -0.005599961" quat="-1 8.468171E-07 -1.060613E-06 -4.675655E-08" name="lfingers">
+                      <geom density="800" type="capsule" size="0.006500006 0.04000003" pos="-0.0239998 -0.02499896 -9.719055E-08" quat="0.7071064 -0.7071079 -4.475506E-07 7.883739E-07" name="lfinger0"/>
+                      <geom density="800" type="capsule" size="0.006500006 0.04000003" pos="-0.007999612 -0.02999928 6.055874E-07" quat="0.7071064 -0.7071079 -4.475506E-07 7.883739E-07" name="lfinger1"/>
+                      <geom density="800" type="capsule" size="0.006000006 0.04000003" pos="0.008000765 -0.02999953 -8.041832E-08" quat="0.7071064 -0.7071079 -4.475506E-07 7.883739E-07" name="lfinger2"/>
+                      <geom density="800" type="capsule" size="0.005500005 0.04000003" pos="0.02400114 -0.02499957 8.457463E-07" quat="0.7071064 -0.7071079 -4.475506E-07 7.883739E-07" name="lfinger3"/>
+                      <site type="sphere" size="0.01000001" pos="5.115607E-07 -0.07599943 3.917122E-07" quat="-1 0 0 0" name="site_91"/>
+                    </body>
+                    <body pos="-0.01349998 -0.01460004 -0.005600043" quat="0.9238801 -1.799217E-06 2.709754E-07 -0.3826833" name="lthumb">
+                      <geom density="800" type="capsule" size="0.008000002 0.03000001" pos="3.156609E-07 -0.03000018 -6.081514E-07" quat="-4.588371E-07 -1.485766E-06 -0.7071075 -0.7071066" name="lthumb"/>
+                    </body>
+                    <site name="lhand" quat="-0.6920 0.0368 0.0765 -0.7169"/>
+                  </body>
+                </body>
+              </body>
+            </body>
+            <body pos="0.0006231575 0.1425357 0.0290535" quat="-0.9856161 0.009201721 0.03797701 -0.1644204" name="rclavicle">
+              <joint type="hinge" name="rclaviclerz" axis="0.3361619 0.9072874 0.2526358" range="-20.00001 20" actuatorfrcrange="-240 240" stiffness="100" damping="40"/>
+              <joint type="hinge" name="rclaviclery" axis="0.01813977 0.2619583 -0.9649087" range="-10 20.00001" actuatorfrcrange="-240 240" stiffness="100" damping="40"/>
+              <geom density="800" type="capsule" size="0.07500004 0.05477293" pos="-0.09300007 0.01799988 -0.0009999931" quat="0.6879719 0.2789873 0.669971 -2.598814E-07" name="rclavicle"/>
+              <body pos="-0.1732355 0.06051867 0.01317251" quat="0.1288626 0.7805872 0.5659358 -0.2319376" name="rhumerus">
+                <joint name="rhumerusr_x" type="hinge" axis="1 0 0" range="-120.0 120.0" actuatorfrcrange="-96 96" stiffness="20" damping="12"/>
+                <joint name="rhumerusr_y" type="hinge" axis="0 1 0" range="-120.0 120.0" actuatorfrcrange="-96 96" stiffness="20" damping="12"/>
+                <joint name="rhumerusr_z" type="hinge" axis="0 0 1" range="-120.0 120.0" actuatorfrcrange="-96 96" stiffness="20" damping="12"/>
+                <geom density="800" type="capsule" size="0.04200003 0.1372528" pos="-0.005000073 -0.1530001 0.003000065" quat="0.6123732 -0.6123723 -0.353554 -0.3535526" name="rhumerus"/>
+                <body pos="-0.0007746196 -0.3049895 -0.003183066" quat="-0.9999352 -0.009088869 -2.857894E-07 -0.006889115" name="rradius">
+                  <joint type="hinge" name="rradiusrx" axis="0.7103774 -0.006148363 0.7037941" range="-10 170" actuatorfrcrange="-144 144" damping="5"/>
+                  <geom density="800" type="capsule" size="0.03000002 0.08000006" pos="8.325182E-09 -0.1310001 0.008999975" quat="0.5920397 -0.6281146 -0.3492032 -0.3647173" name="rradius"/>
+                  <body pos="-0.00426133 -0.2611268 0.002021621" quat="-0.500002 -4.090725E-07 -0.8660246 -3.023232E-07" name="rhand">
+                    <geom density="800" type="ellipsoid" size="0.03500002 0.02000001 0.04500004" pos="-0.007699993 -0.03189995 -0.00980006" quat="-1.875899E-06 1.550208E-06 0.7071064 0.7071077" name="rhand" class="contact"/>
+                    <body pos="-0.007700057 -0.08990004 -0.009799963" quat="-1 3.993623E-08 3.237807E-07 6.765985E-07" name="rfingers">
+                      <geom density="800" type="capsule" size="0.006500003 0.04000002" pos="0.02400065 -0.02500043 -5.692893E-08" quat="0.7071066 -0.7071071 1.103975E-06 2.934186E-06" name="rfinger0"/>
+                      <geom density="800" type="capsule" size="0.006500003 0.04000002" pos="0.008000303 -0.03000085 -5.098124E-07" quat="0.7071066 -0.7071071 1.103975E-06 2.934186E-06" name="rfinger1"/>
+                      <geom density="800" type="capsule" size="0.006000003 0.04000002" pos="-0.007999555 -0.03000069 -9.981338E-07" quat="0.7071066 -0.7071071 1.103975E-06 2.934186E-06" name="rfinger2"/>
+                      <geom density="800" type="capsule" size="0.005500003 0.04000002" pos="-0.02400016 -0.02499975 3.98923E-07" quat="0.7071066 -0.7071071 1.103975E-06 2.934186E-06" name="rfinger3"/>
+                      <site type="sphere" size="0.01" pos="-6.812955E-07 -0.07600033 1.640097E-07" quat="-1 0 0 0" name="site_97"/>
+                    </body>
+                    <body pos="0.01730002 -0.01489999 -0.009800098" quat="0.9238799 1.209558E-06 9.880584E-07 0.3826832" name="rthumb">
+                      <geom density="800" type="capsule" size="0.008000005 0.03000001" pos="1.151679E-07 -0.03000004 -5.523718E-07" quat="1.082283E-06 2.328695E-06 0.7071074 0.7071065" name="rthumb"/>
+                    </body>
+                    <site name="rhand" quat="0.7054 -0.0565 0.0691 -0.7032"/>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <site name="root" quat="0.7000 -0.7141 -0.0000 -0.0000"/>
+    </body>
+    <light name="headlight" mode="trackcom" target="root" diffuse=".3 .3 .3" specular="0.3 0.3 0.3" pos="0 0 6" directional="true" castshadow="false"/>
+    <light name="spotlight" mode="trackcom" diffuse=".5 .5 .5" specular="0.3 0.3 0.3" pos="6 6 4" dir="-1 -1 -0.4" cutoff="30"/>
+    <light name="backlight" mode="trackcom" diffuse=".3 .3 .3" specular="0.3 0.3 0.3" pos="0 -6 1" dir="0 1 0" directional="true" castshadow="false"/>
+    <camera name="global" pos="2.5 4 1.4" xyaxes="-0.35 0.8 0 -0.5 0 2" fovy="70"/>
+    <camera name="front" pos="0 3 2.2" xyaxes="-1 0 0 0 -1 2"/>
+    <camera name="side" pos="3 0 2.2" xyaxes="0 1 0 -1 0 2"/>
+    <camera name="track" mode="trackcom" target="root" pos="2.2 0.7 1" xyaxes="-0.2 0.8 0 -0.5 0 2" fovy="75"/>
+  </worldbody>
+  <contact/>
+  <tendon/>
+  <equality/>
+  <actuator>
+    <position name="lfemurr_x" joint="lfemurr_x" kp="180" kv="2"/>
+    <position name="lfemurr_y" joint="lfemurr_y" kp="180" kv="2"/>
+    <position name="lfemurr_z" joint="lfemurr_z" kp="180" kv="2"/>
+    <position name="ltibiarx" joint="ltibiarx" kp="180" kv="2"/>
+    <position name="lfootrz" joint="lfootrz" kp="90" kv="2"/>
+    <position name="lfootrx" joint="lfootrx" kp="90" kv="2"/>
+    <position name="ltoesrx" joint="ltoesrx" kp="72" kv="0.8"/>
+    <position name="rfemurr_x" joint="rfemurr_x" kp="180" kv="2"/>
+    <position name="rfemurr_y" joint="rfemurr_y" kp="180" kv="2"/>
+    <position name="rfemurr_z" joint="rfemurr_z" kp="180" kv="2"/>
+    <position name="rtibiarx" joint="rtibiarx" kp="180" kv="2"/>
+    <position name="rfootrz" joint="rfootrz" kp="90" kv="2"/>
+    <position name="rfootrx" joint="rfootrx" kp="90" kv="2"/>
+    <position name="rtoesrx" joint="rtoesrx" kp="72" kv="0.8"/>
+    <position name="lowerbackr_x" joint="lowerbackr_x" kp="360" kv="6"/>
+    <position name="lowerbackr_y" joint="lowerbackr_y" kp="360" kv="6"/>
+    <position name="lowerbackr_z" joint="lowerbackr_z" kp="360" kv="6"/>
+    <position name="upperbackrz" joint="upperbackrz" kp="360" kv="6"/>
+    <position name="upperbackry" joint="upperbackry" kp="360" kv="6"/>
+    <position name="thoraxr_x" joint="thoraxr_x" kp="360" kv="6"/>
+    <position name="thoraxr_y" joint="thoraxr_y" kp="360" kv="6"/>
+    <position name="thoraxr_z" joint="thoraxr_z" kp="360" kv="6"/>
+    <position name="upperneckr_x" joint="upperneckr_x" kp="240" kv="4"/>
+    <position name="upperneckr_y" joint="upperneckr_y" kp="240" kv="4"/>
+    <position name="upperneckr_z" joint="upperneckr_z" kp="240" kv="4"/>
+    <position name="headr_x" joint="headr_x" kp="36" kv="0.8"/>
+    <position name="headr_y" joint="headr_y" kp="36" kv="0.8"/>
+    <position name="headr_z" joint="headr_z" kp="36" kv="0.8"/>
+    <position name="lclaviclerz" joint="lclaviclerz" kp="120" kv="1.6"/>
+    <position name="lclaviclery" joint="lclaviclery" kp="120" kv="1.6"/>
+    <position name="lhumerusr_x" joint="lhumerusr_x" kp="48" kv="1.6"/>
+    <position name="lhumerusr_y" joint="lhumerusr_y" kp="48" kv="1.6"/>
+    <position name="lhumerusr_z" joint="lhumerusr_z" kp="48" kv="1.6"/>
+    <position name="lradiusrx" joint="lradiusrx" kp="72" kv="0.8"/>
+    <position name="rclaviclerz" joint="rclaviclerz" kp="120" kv="1.6"/>
+    <position name="rclaviclery" joint="rclaviclery" kp="120" kv="1.6"/>
+    <position name="rhumerusr_x" joint="rhumerusr_x" kp="48" kv="1.6"/>
+    <position name="rhumerusr_y" joint="rhumerusr_y" kp="48" kv="1.6"/>
+    <position name="rhumerusr_z" joint="rhumerusr_z" kp="48" kv="1.6"/>
+    <position name="rradiusrx" joint="rradiusrx" kp="72" kv="0.8"/>
+  </actuator>
+  <sensor>
+    <gyro site="root" name="gyro"/>
+    <accelerometer site="root" name="accelerometer"/>
+    <framezaxis objtype="site" objname="root" name="upvector"/>
+    <framexaxis objtype="site" objname="root" name="forwardvector"/>
+    <framelinvel objtype="site" objname="root" name="global_linvel"/>
+    <frameangvel objtype="site" objname="root" name="global_angvel"/>
+    <framepos objtype="site" objname="root" name="position"/>
+    <framequat objtype="site" objname="root" name="orientation"/>
+    <framelinvel objtype="site" objname="lfoot" name="lfoot_global_linvel"/>
+    <framelinvel objtype="site" objname="rfoot" name="rfoot_global_linvel"/>
+    <framexaxis objtype="site" objname="lfoot" name="lfoot_upvector"/>
+    <framexaxis objtype="site" objname="rfoot" name="rfoot_upvector"/>
+    <framepos objtype="site" objname="lfoot" name="lfoot_pos"/>
+    <framepos objtype="site" objname="rfoot" name="rfoot_pos"/>
+    <force name="lfoot_force" site="lfoot"/>
+    <force name="rfoot_force" site="rfoot"/>
+    <contact name="right_foot_left_foot_found" geom1="rfoot" geom2="lfoot" reduce="mindist" num="1" data="found"/>
+    <contact name="left_foot_right_shin_found" geom1="lfoot" geom2="rtibia" reduce="mindist" num="1" data="found"/>
+    <contact name="right_foot_left_shin_found" geom1="rfoot" geom2="ltibia" reduce="mindist" num="1" data="found"/>
+    <contact name="left_hand_left_thigh_found" geom1="lhand" geom2="lhipjoint" reduce="mindist" num="1" data="found"/>
+    <contact name="right_hand_right_thigh_found" geom1="rhand" geom2="rhipjoint" reduce="mindist" num="1" data="found"/>
+    <contact name="lfoot_floor_found" geom1="lfoot" geom2="floor" reduce="mindist" num="1" data="found"/>
+    <contact name="rfoot_floor_found" geom1="rfoot" geom2="floor" reduce="mindist" num="1" data="found"/>
+    <contact name="lhand_floor_found" geom1="lhand" geom2="floor" reduce="mindist" num="1" data="found"/>
+    <contact name="rhand_floor_found" geom1="rhand" geom2="floor" reduce="mindist" num="1" data="found"/>
+  </sensor>
+  <compiler coordinate="local" autolimits="true" angle="degree"/>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="1 1 1" rgb2="1 1 1" width="800" height="800"/>
+    <texture name="body" type="cube" builtin="flat" mark="cross" width="128" height="128" rgb1="0.8 0.6 0.4" rgb2="0.8 0.6 0.4" markrgb="1 1 1" random="0.01"/>
+    <texture name="groundplane" type="2d" builtin="checker" mark="edge" rgb1="1 1 1" rgb2="1 1 1" markrgb="0 0 0" width="300" height="300"/>
+    <material name="body" texture="body" texuniform="true" rgba="0.2 0.5 1.0 1"/>
+    <material name="groundplane" texture="groundplane" texuniform="true" texrepeat="5 5" reflectance="0"/>
+  </asset>
+  <option timestep="0.008" integrator="implicitfast" iterations="5" ls_iterations="8">
+    <flag eulerdamp="disable"/>
+  </option>
+  <custom>
+    <numeric name="max_contact_points" data="8"/>
+    <numeric name="max_geom_pairs" data="4"/>
+  </custom>
+  <statistic center="0 0 0.7" extent="1.2" meansize="0.04"/>
+  <visual>
+    <headlight diffuse="0.8 0.8 0.8" ambient="0.2 0.2 0.2" specular="1 1 1"/>
+    <rgba force="1 0 0 1"/>
+    <global azimuth="140" elevation="-20" offwidth="1280" offheight="960"/>
+    <map force="0.01"/>
+    <scale framelength="2" forcewidth="0.3" contactwidth="0.5" contactheight="0.2"/>
+    <quality shadowsize="8192"/>
+  </visual>
+  <size memory="100M"/>
+  <default>
+    <geom type="capsule" condim="1" contype="0" conaffinity="0" material="body"/>
+    <joint damping="2" stiffness="2" armature="0.03" limited="true"/>
+    <position kp="3" kv="2" inheritrange="1"/>
+    <site size="0.01" rgba="1 0 0 .25"/>
+    <default class="contact">
+      <geom priority="1" condim="4" contype="0" conaffinity="1" solimp="0.9 0.95 0.023" friction="0.6 0.005 0.0001"/>
+    </default>
+    <default class="stiff_medium">
+      <joint stiffness="10"/>
+    </default>
+    <default class="stiff_medium_higher">
+      <joint stiffness="50"/>
+    </default>
+    <default class="stiff_high">
+      <joint stiffness="100"/>
+    </default>
+  </default>
+  <keyframe>
+    <key name="T-pose" qpos="0.0 0.0 0.9181875 0.7000312209129333 0.7141122817993164 0.0 0.0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0" ctrl="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0"/>
+    <key name="A-pose" qpos="0.0 0.0 0.9181875 0.7000312209129333 0.7141122817993164 0.0 0.0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.67 1.21 0 0 0 0 0.67 -1.21 0" ctrl="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.67 1.21 0 0 0 0 0.67 -1.21 0"/>
+  </keyframe>
+</mujoco>
